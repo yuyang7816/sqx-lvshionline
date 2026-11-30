@@ -1,0 +1,77 @@
+/* ==================
+          布局（仅保留项目实际用到的工具类）
+ ==================== */
+
+.flex {
+	display: flex;
+}
+
+.flex-wrap {
+	flex-wrap: wrap;
+}
+
+.align-start {
+	align-items: flex-start;
+}
+
+.align-end {
+	align-items: flex-end;
+}
+
+.align-center {
+	align-items: center;
+}
+
+.align-stretch {
+	align-items: stretch;
+}
+
+.justify-end {
+	justify-content: flex-end;
+}
+
+.justify-center {
+	justify-content: center;
+}
+
+.justify-between {
+	justify-content: space-between;
+}
+
+.justify-around {
+	justify-content: space-around;
+}
+
+.padding-bottom {
+	padding-bottom: 30upx;
+}
+
+/* 固定底栏：适配 iPhone 底部横条 / 安卓手势区 / 小程序安全区；H5 无刘海时也保留基础内边距 */
+.safe-fixed-bottom {
+	padding-bottom: calc(16rpx + constant(safe-area-inset-bottom));
+	padding-bottom: calc(16rpx + env(safe-area-inset-bottom));
+	box-sizing: border-box;
+}
+
+.safe-page-bottom {
+	padding-bottom: calc(40rpx + constant(safe-area-inset-bottom));
+	padding-bottom: calc(40rpx + env(safe-area-inset-bottom));
+	box-sizing: border-box;
+}
+
+/* 自定义导航内容区：宽度由 buildNavContentStyle / navSafe 动态控制 */
+.nav-capsule-safe {
+	display: flex;
+	align-items: center;
+	box-sizing: border-box;
+	min-width: 0;
+	overflow: hidden;
+}
+
+/* 自定义导航内搜索框：随父级伸缩，避免写死宽度顶到胶囊 */
+.nav-capsule-safe .topCenter {
+	flex: 1;
+	min-width: 0;
+	width: auto;
+	overflow: hidden;
+}

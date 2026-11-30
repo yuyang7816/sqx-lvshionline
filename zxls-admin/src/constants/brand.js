@@ -1,0 +1,5 @@
+export const BRAND_NAME = '在线律师'
+export const BRAND_ADMIN_TITLE = '在线律师管理后台'
+export const BRAND_ADMIN_SUFFIX = '在线律师管理台'
+export const BRAND_COMPANY = '在线律师平台'
+export const BRAND_LOGO_TEXT = '律'

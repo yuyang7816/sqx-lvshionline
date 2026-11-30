@@ -1,0 +1,7 @@
+{
+  "description": "本地私有配置。微信开发者工具联调时关闭合法域名校验。",
+  "projectname": "在线律师",
+  "setting": {
+    "urlCheck": false
+  }
+}

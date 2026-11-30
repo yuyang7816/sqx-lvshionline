@@ -1,0 +1,23 @@
+{
+  "name": "uniapp-app-xinlizixun",
+  "version": "1.0.0",
+  "main": "main.js",
+  "dependencies": {
+    "delegate": "^3.2.0",
+    "good-listener": "^1.2.2",
+    "pinia": "^2.1.7",
+    "sass": "^1.99.0",
+    "select": "^1.1.2",
+    "tiny-emitter": "^2.1.0",
+    "vue": "^3.4.21",
+    "vue-i18n": "^9.1.9",
+    "vuex": "^4.1.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

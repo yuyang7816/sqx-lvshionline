@@ -1,0 +1,460 @@
+{
+	"easycom": {
+		"autoscan": true,
+		// 注意一定要放在custom里，否则无效，https://ask.dcloud.net.cn/question/131175
+		"custom": {
+			"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom",
+				"backgroundColor": "#EAF3F8",
+				"backgroundColorTop": "#2F6F9E"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom",
+				"backgroundColor": "#FFFFFF",
+				"backgroundColorTop": "#FFFFFF"
+			}
+		},
+		{
+			"path": "pages/msg/msg",
+			"style": {
+				"navigationBarTitleText": "消息",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true,
+				"backgroundColor": "#EAF3F8",
+				"backgroundColorTop": "#FFFFFF"
+			}
+		},
+		{
+			"path": "pages/msg/msgInfo",
+			"style": {
+				"navigationBarTitleText": "咨询对话",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"backgroundColor": "#FFFFFF",
+				"backgroundColorTop": "#FFFFFF"
+			}
+		},
+		{
+			"path": "pages/msg/noticeList",
+			"style": {
+				"navigationBarTitleText": "系统通知",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"backgroundColor": "#FFFFFF",
+				"backgroundColorTop": "#FFFFFF",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/webView/webView",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/public/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#7AABC8",
+				"navigationBarTextStyle": "black",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/public/resetPwd",
+			"style": {
+				"navigationBarTitleText": "重置密码",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/userinfo",
+			"style": {
+				"navigationBarTitleText": "用户信息"
+			}
+		}
+	],
+	"subPackages": [{
+		"root": "package",
+		"pages": [{
+				"path": "Info/Info",
+				"style": {
+					"navigationBarTitleText": "详情",
+					"navigationStyle": "custom"
+				}
+			},
+			{
+				"path": "evaluate/evaluate",
+				"style": {
+					"navigationBarTitleText": "评价",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "order/order",
+				"style": {
+					"navigationBarTitleText": "支付订单"
+				}
+			},
+			{
+				"path": "consulting/consulting",
+				"style": {
+					"navigationBarTitleText": "当事人",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "consulting/add",
+				"style": {
+					"navigationBarTitleText": "新增档案"
+				}
+			},
+			{
+				"path": "coupon/couponList",
+				"style": {
+					"navigationBarTitleText": "我的优惠券",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "follow/followList",
+				"style": {
+					"navigationBarTitleText": "我的关注",
+					"enablePullDownRefresh": true,
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "myConsulting/myConsulting",
+				"style": {
+					"navigationBarTitleText": "我的咨询",
+					"enablePullDownRefresh": true,
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "vip/vip",
+				"style": {
+					"navigationBarTitleText": "会员权益",
+					"navigationBarBackgroundColor": "#FFCB9F",
+					"navigationBarTextStyle": "white",
+					"backgroundColor": "#FFCB9F",
+					"backgroundColorTop": "#FFCB9F"
+				}
+			},
+			{
+				"path": "order/orderList",
+				"style": {
+					"navigationBarTitleText": "我的订单",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#FFFFFF",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "order/orderDetail",
+				"style": {
+					"navigationBarTitleText": "订单详情",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "order/orderPay",
+				"style": {
+					"navigationBarTitleText": "订单支付",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "settingIn/settingIn",
+				"style": {
+					"navigationBarTitleText": "律师入驻",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8",
+					"backgroundColorBottom": "#EAF3F8"
+				}
+			},
+			{
+				"path": "classification/classification",
+				"style": {
+					"navigationBarTitleText": "",
+					"navigationStyle": "custom"
+				}
+			},
+			{
+				"path": "search/search",
+				"style": {
+					"navigationBarTitleText": "",
+					"navigationStyle": "custom"
+				}
+			},
+			{
+				"path": "setting/setting",
+				"style": {
+					"navigationBarTitleText": "设置中心"
+				}
+			},
+			{
+				"path": "setting/xieyi",
+				"style": {
+					"navigationBarTitleText": ""
+				}
+			},
+			{
+				"path": "setting/logOff",
+				"style": {
+					"navigationBarTitleText": "注销账号"
+				}
+			},
+				{
+					"path": "workbench/workbench",
+					"style": {
+						"navigationBarTitleText": "律师工作台",
+						"navigationStyle": "custom"
+					}
+				},
+			{
+				"path": "appointment/list",
+				"style": {
+					"navigationBarTitleText": "预约信息",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "wallet/income",
+				"style": {
+					"navigationBarTitleText": "收益明细",
+					"enablePullDownRefresh": true,
+					"navigationBarBackgroundColor": "#FFFFFF",
+					"backgroundColor": "#FFFFFF",
+					"backgroundColorTop": "#FFFFFF"
+				}
+			},
+			{
+				"path": "wallet/withdraw",
+				"style": {
+					"navigationBarTitleText": "立即提现",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "wallet/withdrawAccount",
+				"style": {
+					"navigationBarTitleText": "收款账户",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "wallet/balance",
+				"style": {
+					"navigationBarTitleText": "我的零钱",
+					"navigationBarBackgroundColor": "#FFFFFF",
+					"backgroundColor": "#FFFFFF",
+					"backgroundColorTop": "#FFFFFF"
+				}
+			},
+			{
+				"path": "wallet/recharge",
+				"style": {
+					"navigationBarTitleText": "零钱充值",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "fans/fansList",
+				"style": {
+					"navigationBarTitleText": "我的粉丝",
+					"enablePullDownRefresh": true,
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "doctorOrder/list",
+				"style": {
+					"navigationBarTitleText": "累计咨询",
+					"enablePullDownRefresh": true,
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "doctorEvaluate/list",
+				"style": {
+					"navigationBarTitleText": "我的评价",
+					"enablePullDownRefresh": true,
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "tools/about",
+				"style": {
+					"navigationBarTitleText": "关于我们",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#EAF3F8"
+				}
+			},
+			{
+				"path": "tools/report",
+				"style": {
+					"navigationBarTitleText": "举报中心",
+					"navigationBarBackgroundColor": "#FFFFFF",
+					"navigationBarTextStyle": "black",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#FFFFFF",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "tools/reportSubmit",
+				"style": {
+					"navigationBarTitleText": "提交举报"
+				}
+			},
+			{
+				"path": "tools/appeal",
+				"style": {
+					"navigationBarTitleText": "申诉中心",
+					"navigationBarBackgroundColor": "#FFFFFF",
+					"navigationBarTextStyle": "black",
+					"backgroundColor": "#EAF3F8",
+					"backgroundColorTop": "#FFFFFF",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "tools/appealSubmit",
+				"style": {
+					"navigationBarTitleText": "提交申诉"
+				}
+			},
+			{
+				"path": "tools/referral",
+				"style": {
+					"navigationBarTitleText": "收益概览",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"enablePullDownRefresh": true,
+					"onReachBottomDistance": 80
+				}
+			},
+			{
+				"path": "tools/invite",
+				"style": {
+					"navigationBarTitleText": "邀请好友",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8"
+				}
+			},
+			{
+				"path": "tools/team",
+				"style": {
+					"navigationBarTitleText": "我的团队",
+					"navigationBarBackgroundColor": "#EAF3F8",
+					"backgroundColor": "#EAF3F8",
+					"enablePullDownRefresh": true,
+					"onReachBottomDistance": 80
+				}
+			}
+
+		]
+	}, {
+		"root": "my",
+		"pages": [{
+			"path": "feedback/feedback",
+			"style": {
+				"navigationBarTitleText": "意见反馈"
+			}
+		},
+		{
+			"path": "feedbackIndex/feedbackIndex",
+			"style": {
+				"navigationBarTitleText": "帮助中心"
+			}
+		},
+		{
+			"path": "helpDetail/helpDetail",
+			"style": {
+				"navigationBarTitleText": "帮助详情"
+			}
+		},
+		{
+			"path": "setting/customer",
+			"style": {
+				"navigationBarTitleText": "联系客服"
+			}
+		}
+	]
+	}],
+	"globalStyle": {
+		// #ifdef H5
+		"navigationStyle": "custom",
+		// #endif
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "在线律师",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#FFFFFF",
+		"backgroundColorTop": "#FFFFFF",
+		"backgroundColorBottom": "#FFFFFF"
+	},
+	"tabBar": {
+		"color": "#808080",
+		"selectedColor": "#2F6F9E",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "white",
+		"height": "50px",
+		"iconWidth": "18px",
+		"spacing": "3px",
+		"list": [{
+			"pagePath": "pages/index/index",
+			"iconPath": "static/image/tabbar/index.png",
+			"selectedIconPath": "static/image/tabbar/index_.png",
+			"text": "首页"
+		}, {
+			"pagePath": "pages/msg/msg",
+			"iconPath": "static/image/tabbar/msg.png",
+			"selectedIconPath": "static/image/tabbar/msg_.png",
+			"text": "消息"
+		}, {
+			"pagePath": "pages/my/my",
+			"iconPath": "static/image/tabbar/my.png",
+			"selectedIconPath": "static/image/tabbar/my_.png",
+			"text": "我的"
+		}]
+	},
+	"uniIdRouter": {}
+}

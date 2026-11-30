@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.sqx</groupId>
+        <artifactId>sqx-modules</artifactId>
+        <version>${revision}</version>
+    </parent>
+
+    <artifactId>sqx-app</artifactId>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-core</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-pay</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-doc</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-mail</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-sms</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-file</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-shiro</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-websocket</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-common-mybatis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sqx</groupId>
+            <artifactId>sqx-system</artifactId>
+            <version>${revision}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>okhttp</artifactId>
+            <version>${okhttp3.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-core</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-crypto</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <profiles>
+        <!-- §8.8 每日 CI：全部 UT + API（默认，ci-daily 显式激活同此配置） -->
+        <profile>
+            <id>ci-daily</id>
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+        </profile>
+        <!-- §8.8 提测/发版：§8.3 全模块 UT+API + §8.4 E2E-01～16 -->
+        <profile>
+            <id>ci-release</id>
+            <properties>
+                <skipTests>false</skipTests>
+            </properties>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <configuration>
+                            <skipTests>false</skipTests>
+                            <excludes combine.self="override"/>
+                            <includes combine.self="override">
+                                <include>**/unit/**/*Test.java</include>
+                                <include>**/api/**/*IT.java</include>
+                                <include>**/e2e/**/*IT.java</include>
+                            </includes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <skipTests>${skipTests}</skipTests>
+                    <includes>
+                        <include>**/unit/**/*Test.java</include>
+                        <include>**/api/**/*IT.java</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/e2e/**</exclude>
+                    </excludes>
+                    <reportsDirectory>${project.build.directory}/surefire-reports</reportsDirectory>
+                    <trimStackTrace>false</trimStackTrace>
+                    <systemPropertyVariables>
+                        <spring.profiles.active>${sqx.test.spring.profile}</spring.profiles.active>
+                    </systemPropertyVariables>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-report-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>surefire-report</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>report-only</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>
